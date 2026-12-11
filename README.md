@@ -151,3 +151,9 @@ The classical models used Histogram of Oriented Gradients (HOG) for feature extr
 ## Project Type
 
 Academic Group Project | Computer Vision | Deep Learning | Machine Learning | Data Science
+
+## Project Files
+
+- [Full Project Report (PDF)](./Natural_Scene_Classification_Report.pdf)
+- [Implementation Notebook (Python)](./Natural_Scene_Classification.ipynb)
+
